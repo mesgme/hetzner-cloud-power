@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "hetzner_cloud_power",
+  "project_id": "0bfd0966-3955-47b2-8673-91406e9e4dc5"
+}
